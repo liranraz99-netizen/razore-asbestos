@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><title>משאבת דיגום אוויר על חצובה ליד אזור עבודה, איור עקרוני</title><rect width="640" height="360" rx="22" fill="#F2F4F5"/>
+<line x1="200" y1="170" x2="150" y2="310" stroke="#22303A" stroke-width="5"/><line x1="200" y1="170" x2="250" y2="310" stroke="#22303A" stroke-width="5"/><line x1="200" y1="170" x2="200" y2="310" stroke="#22303A" stroke-width="5"/>
+<rect x="160" y="120" width="80" height="60" rx="10" fill="#3B4A54"/><rect x="232" y="110" width="20" height="36" rx="6" fill="#D9822B"/>
+<path d="M300 140 C 360 100, 420 180, 480 130 S 580 150, 600 120" stroke="#9AA7B0" stroke-width="5" fill="none" stroke-dasharray="4 10" stroke-linecap="round"/>
+<rect x="380" y="200" width="200" height="110" rx="10" fill="#fff" stroke="#22303A" stroke-width="3"/><rect x="400" y="220" width="160" height="14" rx="6" fill="#E4E8EB"/><rect x="400" y="245" width="120" height="14" rx="6" fill="#E4E8EB"/><rect x="400" y="270" width="140" height="14" rx="6" fill="#D9822B"/>
+<line x1="30" y1="310" x2="610" y2="310" stroke="#22303A" stroke-width="3"/></svg>

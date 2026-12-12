@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><title>מבנה בית ספר עם גג שנבדק ויומן בדיקות תלוי בכניסה</title><rect width="640" height="360" rx="22" fill="#F2F4F5"/>
+<polygon points="320,50 570,130 70,130" fill="#E4E8EB" stroke="#22303A" stroke-width="3"/><rect x="95" y="130" width="450" height="170" fill="#fff" stroke="#22303A" stroke-width="3"/>
+<g fill="#E4E8EB"><rect x="125" y="160" width="60" height="50"/><rect x="215" y="160" width="60" height="50"/><rect x="365" y="160" width="60" height="50"/><rect x="455" y="160" width="60" height="50"/></g>
+<rect x="290" y="210" width="60" height="90" fill="#3B4A54"/><rect x="232" y="225" width="44" height="56" rx="4" fill="#fff" stroke="#D9822B" stroke-width="4"/><path d="M240 240 h28 M240 252 h28 M240 264 h18" stroke="#3B4A54" stroke-width="3"/>
+<line x1="20" y1="300" x2="620" y2="300" stroke="#22303A" stroke-width="3"/></svg>

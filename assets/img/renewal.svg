@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><title>בניין ותיק לפני התחדשות עירונית עם סימון נקודות שנבדקות בסקר: גג, צנרת ומחסנים</title><rect width="640" height="360" rx="22" fill="#F2F4F5"/>
+<rect x="150" y="80" width="260" height="220" fill="#fff" stroke="#22303A" stroke-width="3"/><polygon points="140,82 420,82 400,62 160,62" fill="#E4E8EB" stroke="#22303A" stroke-width="3"/>
+<g fill="#E4E8EB"><rect x="175" y="100" width="50" height="40"/><rect x="255" y="100" width="50" height="40"/><rect x="335" y="100" width="50" height="40"/><rect x="175" y="160" width="50" height="40"/><rect x="255" y="160" width="50" height="40"/><rect x="335" y="160" width="50" height="40"/><rect x="175" y="220" width="50" height="40"/><rect x="255" y="220" width="50" height="40"/><rect x="335" y="220" width="50" height="40"/></g>
+<line x1="420" y1="100" x2="420" y2="300" stroke="#3B4A54" stroke-width="8"/><rect x="440" y="230" width="120" height="70" fill="#E4E8EB" stroke="#22303A" stroke-width="3"/>
+<g fill="#D9822B"><circle cx="280" cy="60" r="12"/><circle cx="420" cy="160" r="12"/><circle cx="500" cy="230" r="12"/></g>
+<line x1="30" y1="300" x2="610" y2="300" stroke="#22303A" stroke-width="3"/></svg>
